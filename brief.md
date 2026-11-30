@@ -1,5 +1,51 @@
 # XAUUSD Gold Brief — จันทร์ 30 พ.ย. 2026 (18:27 น.)
 
+## อัปเดตปิดตลาดลอนดอน (00:15 น.)
+**สรุปช่วงที่เพิ่งปิด:** ลอนดอนถึงต้นนิวยอร์ก ทองหลุดจุดต่ำช่วงเอเชีย 3,645.70 · Reuters 3,644.16 ตอน 20:21 น. แล้วลงถึง 3,621.26 ตอน 21:47 น. (−0.9% หลังจากลงเกิน 1% ก่อนหน้านั้น จุดต่ำจริงไม่มีเวลา) · FXEmpire 3,636.73 ตอน 22:38 น. · Trading Economics 3,634.37 ตอน 00:14 น. · ดอลลาร์ (DXY) ราว 104.1 ใกล้สูงสุด 20 เดือน ตลาดให้ Fed ขึ้นดอก 9 ธ.ค. ราว 99% · ทั้งเดือน พ.ย. ลบราว 5.7–6.6% (ไม่พบผล Chicago PMI จากแหล่งที่อ่าน)
+
+**ผลของแผนก่อนหน้า (r0):**
+- A Sell Stop 3,642 (SL 3,681 TP1 3,610 TP2 3,573) **ถูกเปิดแล้ว** (ราคาลงถึง 3,621.26) · ยังไม่มีแหล่งไหนแสดงว่าราคาขึ้นถึง SL 3,681 หรือลงถึง TP1 3,610 → ถ้า EA เปิดไม้ไว้ ไม้ยังถืออยู่ ดูแลเอง (EA อาจไม่ได้ตั้งเพราะ STOP_NEUTRAL 50% < 70%)
+- B ไม่มี
+
+**ราคาอ้างอิง 3,634.37 · มุมมอง: ขาลง (Bearish)** — หลุด 3,645.70 แล้ว ดอลลาร์แข็ง Fed ขึ้นดอกเกือบแน่
+
+### แผนใหม่ ช่วงนิวยอร์กที่เหลือ (ถึงปิดตลาด 05:00 น.)
+| Plan | Side | Type | Entry | SL | TP1 | TP2 | เงื่อนไข |
+|---|---|---|---|---|---|---|---|
+| A | – | NONE | – | – | – | – | Sell Stop ใต้จุดต่ำราว 3,616 ต้องวาง TP1 ก่อนแนวรับ 3,606 (กฎ 5) ได้ R:R ต่ำกว่า 0.5 · ใต้ 3,606 คือ 3,602 ห่าง 32 เกิน 25 (กฎ 4) จึงไม่ตั้ง |
+| B | SELL | LIMIT | 3,644 | 3,683 | 3,620 | 3,610 | รอเด้งทดสอบ 3,645.70 ที่หลุดแล้ว ห่างราคา 9.6 · SL 39 = 1/3 กรอบศุกร์ 116.4 อยู่เหนือ 3,674 · TP1 เหนือจุดต่ำราว 3,616 · TP2 เหนือ 3,606 อยู่ 4 · R:R 0.62 / 0.87 |
+
+R:R ต่ำกว่า 1.2 เพราะจุดต่ำของรอบและแนวรับ 3,606 อยู่ใกล้ · EA ตั้งอัตโนมัติเฉพาะ STOP แผน B เป็น LIMIT ต้องตั้งเองถ้าต้องการ · ถ้าไม้ A (r0) ยังเปิดอยู่ แผน B เป็นฝั่งเดียวกัน ระวังจำนวนไม้เต็ม (max 2)
+
+**จุดที่แผนใช้ไม่ได้:** ปิด 1 ชม. เหนือ 3,674 มุมมองขายใช้ไม่ได้ · เหนือ 3,704 ไปทาง 3,742
+
+**แนวต้าน:** 3,645.70 · 3,674 · 3,703.70   **แนวรับ:** 3,621.26 · 3,606 · 3,569.60
+
+### ข่าวที่รออยู่ (เวลาไทย)
+| เวลา | เหตุการณ์ |
+|---|---|
+| อังคาร 1 ธ.ค. 22:00 | ISM ภาคการผลิต · JOLTS — ยกเลิกออเดอร์ที่ยังรออยู่ทั้งหมดก่อน 20:00 น. (กฎ 8) |
+| พุธ 2 ธ.ค. 20:15 | ADP การจ้างงานเอกชน |
+| พฤหัส 3 ธ.ค. 20:30 / 22:00 | Jobless claims / ISM ภาคบริการ |
+| ศุกร์ 4 ธ.ค. 20:30 | NFP (คาดราว 90k) |
+| พฤหัส 10 ธ.ค. 02:00 | ผลประชุม FOMC |
+
+ออเดอร์ที่ตั้งตามแผนก่อนหน้ายังอยู่ ตรวจสอบและยกเลิกเองได้ในแอป Gold Brief (ระบบไม่ยกเลิกให้อัตโนมัติ)
+
+**แหล่งข้อมูลรอบนี้:**
+- [rallies.ai (Reuters): Gold heads for third monthly drop (30 พ.ย. 9:47 ET)](https://rallies.ai/news/gold-heads-for-third-monthly-drop-on-higher-dollar-rate-hike-bets-4112bb1f58889909)
+- [rallies.ai (Reuters): Gold heads for third monthly decline (30 พ.ย. 1321 GMT)](https://rallies.ai/news/gold-heads-for-third-monthly-decline-as-interest-rate-outlook-weighs-4ec5cf7f491fa7a4)
+- [FXEmpire: Gold price (30 พ.ย. 15:38 UTC)](https://www.fxempire.com/commodities/gold)
+- [Trading Economics: Gold](https://tradingeconomics.com/commodity/gold)
+- [Wisevoter: Gold slips (30 พ.ย.)](https://wisevoter.com/world/2026/11/30/gold-falls-lowest-level-over-year-dollar)
+- [Upstox: Gold price tracker 30 พ.ย.](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/)
+- [Trading and Investment News: Down 5.4% in November](https://www.tradingandinvestmentnews.co.uk/gold-monthly-decline-third-month/)
+- [RoboForex: XAUUSD forecast 30 พ.ย.](https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-forecast-2026-11-30/)
+- [Mitrade: Gold price analysis](https://www.mitrade.com/insights/commodity-analysis/gold/wall-street-bullish-gold-above-3600)
+- [LiteFinance: Gold forecast](https://www.litefinance.org/blog/analysts-opinions/gold-price-prediction-forecast/daily-and-weekly/)
+
+---
+
 ## อัปเดตปิดตลาดนิวยอร์ก
 ศุกร์ (สหรัฐครึ่งวัน) ทองแกว่ง 3,569.60–3,686.00 (Kitco, จุดสูงไม่มีเวลา) ปิดราว 3,653 (+2.4%) หุ้นเทค/AI ฟื้น แรงขายบังคับลดลง · ทั้งสัปดาห์ +3.25% บวกครั้งแรกในรอบ 3 สัปดาห์ แต่ทั้งเดือน พ.ย. ยังลบราว 6% · แผน r1 Sell Stop 3,661 ราคาลงผ่านจุดเข้า แต่ไม่รู้ว่าโดน SL ก่อนหรือไม่ และ EA ไม่ได้ตั้งให้ · หมายเหตุ: รอบนี้รันช้า (18:27 น. จันทร์) จึงรวมช่วงเอเชียวันจันทร์แล้ว
 
