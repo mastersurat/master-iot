@@ -1,53 +1,49 @@
 {
  "v": 1,
- "date": "2026-11-27",
- "generated": "2026-11-28 00:08 +07",
- "rev": 2,
- "session": "LONDON_CLOSE",
- "session_note": "Day 3,569.60-3,686 (Kitco); 3,637.20 at 21:29 BKK. A sell stop 3,661 traded through, fill/SL order unknown; EA had it gated",
- "rev_note": "No entries: Friday after 12:00 ET (rule 7b), no 1h high/low in sources, ~2.5h to COMEX close, EA weekend close",
- "price_ref": 3637.2,
+ "date": "2026-11-30",
+ "generated": "2026-11-30 18:27 +07",
+ "rev": 0,
+ "session": "NY_CLOSE",
+ "session_note": "Fri 3,569.60-3,686, closed ~3,653 (+2.4%, AI stock rebound); r1 sell stop 3,661 traded, SL/fill order unknown; EA gated it",
+ "rev_note": "",
+ "price_ref": 3655.93,
  "bias": "NEUTRAL",
- "bias_note": "Rebound faded from 3,686 to ~3,637; Dec hike priced",
- "headline": "Gold eases to ~3,637 after 3,686 high in thin US half day; still +2% on day",
+ "bias_note": "Rebound stalls under 3,674-3,704; hike priced",
+ "headline": "Gold ~3,656 Mon after +3.25% week; capped below 3,704, Fed hike and NFP in focus",
  "summary": [
-  "Kitco day range 3,569.60-3,686.00; 3,637.20 bid (+71.70, +2.01%) at 9:29 ET / 21:29 BKK",
-  "Reuters 3,635.81 at 9:34 ET after >3% earlier; gains pared on firm dollar, yields (10y ~4.89%)",
-  "r1 A sell stop 3,661: price traded below it (3,637); SL 3,681 vs 3,686 high order unknown",
-  "EA status 17:32 BKK: A gated (STOP_NEUTRAL), no auto order, no open positions; check app",
-  "No new entry: thin Friday close, COMEX ends 02:45 BKK; next plan Monday morning brief"
+  "Fri close ~3,653 (+2.4%), week +3.25%, first weekly gain in 3; Nov ~-6% (FinanceFeeds, Longbridge)",
+  "Mon: Reuters 3,673.99 at 10:24 BKK; Kitco day 3,645.70-3,703.70; 3,655.93 at 16:53 BKK (goldprice)",
+  "Dec 9 Fed hike ~99% priced (CME/Mitrade); DXY ~104.1 near 20-month high; US 10y ~4.94%",
+  "Levels: res 3,674, 3,689.87/3,697 (FXEmpire), 3,703.70, 3,742; sup 3,645.70, 3,606, 3,569.60",
+  "Week: ISM mfg Tue, ADP Wed, ISM services Thu, NFP Fri (90k exp.); morning orders off Tue 20:00"
  ],
  "events": [
-  "Sat 01:00 BKK  US stocks early close",
-  "Sat 02:45 BKK  COMEX gold early close",
-  "Sun  OPEC+ ministers meeting",
-  "Mon 30 Nov  month-end, Chicago PMI",
-  "Tue 1 Dec 22:00 BKK  ISM manufacturing, JOLTS",
-  "Fri 4 Dec 20:30 BKK  US NFP",
-  "Thu 10 Dec 02:00 BKK  FOMC decision"
+  "Tue 22:00 BKK  ISM mfg, JOLTS",
+  "Fri 20:30 BKK  US NFP (Nov)",
+  "Thu 10 Dec 02:00 BKK  FOMC"
  ],
  "levels": {
   "r": [
-   3665.0,
-   3686.0,
-   3750.0
+   3674.0,
+   3703.7,
+   3742.0
   ],
   "s": [
-   3608.0,
-   3569.6,
-   3500.0
+   3645.7,
+   3606.0,
+   3569.6
   ]
  },
  "plans": [
   {
    "id": "A",
    "side": "SELL",
-   "type": "NONE",
-   "entry": 0,
-   "sl": 0,
-   "tp1": 0,
-   "tp2": 0,
-   "note": "Rule 7b: Friday after 12:00 ET, no 1h high/low in sources; sell stop under 3,608 is 29 off (rule 4). Skip"
+   "type": "STOP",
+   "entry": 3642.0,
+   "sl": 3681.0,
+   "tp1": 3610.0,
+   "tp2": 3573.0,
+   "note": "3.7 under 3,645.70 low, 14 off; SL 39; RR 0.82/1.77"
   },
   {
    "id": "B",
@@ -57,39 +53,43 @@
    "sl": 0,
    "tp1": 0,
    "tp2": 0,
-   "note": "Rule 7b; buy limit 3,608 would be 29 off (>15, rule 1) with ~2.5h left before weekend close. Skip"
+   "note": "High 3,703.70 48 off; stop 3,678 TP1 RR 0.38: skip"
   }
  ],
- "invalid": "Neutral view void: 1h close above 3,686 opens 3,750; below 3,608 reopens 3,570",
- "risk_note": "No entries for the rest of Friday. If r1 A (sell stop 3,661) was placed by hand it may be open: check SL 3,681 / TP 3,612 in the app. EA closes trades before the weekend. Scenario analysis from public sources. Not financial advice.",
- "lesson_applied": "Rule 7b Friday after 12:00 ET: no 1h extreme -> no entry; rule 4/1 distance caps also fail",
+ "invalid": "Sell view void above 3,681; 1h close above 3,704 opens 3,742",
+ "risk_note": "Plan A TP1 RR 0.82 (<1.2): first tested support 3,606 is close. EA may gate A (STOP_NEUTRAL 50% < 70%). Cancel any live order by Tue 20:00 BKK before ISM (rule 8). Scenario analysis from public sources. Not financial advice.",
+ "lesson_applied": "Rules 1/4: sell stop 3.7 past Mon low, 14 off; rule 6 SL 39 = 1/3 of Fri 116 range",
  "review": {
-  "for_date": "2026-11-26",
+  "for_date": "2026-11-27",
   "result": "NOT_TRIGGERED",
-  "text": "Final r2 sell stop 3,548 missed by 3.4 (low 3,551.40). r0 A buy filled 3,594.27, r1 A sell filled 3,556.97: both open, hedged -37.50, no SL/TP hit. Range 3,551.40-3,607.90."
+  "text": "Final r2 posted no entry. r0 sell stop 3,548 missed (low 3,558.05). r1 sell stop 3,661 traded (3,637 at 21:29) but SL 3,681 vs untimed 3,686 high unknown; EA gated it. Close ~3,653."
  },
  "sources": [
-  "Kitco spot gold page 2026-11-27 9:29 ET",
-  "Eurasia Business News (Reuters, Kitco) 2026-11-27 16:23 UTC",
-  "FinanceFeeds 2026-11-27 07:00 GMT",
-  "ANC Trading (Reuters, Swissquote) 2026-11-27",
-  "Mitrade AU 2026-11-27",
-  "LiteFinance 2026-11-27",
-  "EA status/results feed 2026-11-27 17:32"
+  "Reuters (Business Recorder) 2026-11-30",
+  "FinanceFeeds 2026-11-30",
+  "FXEmpire 2026-11-30",
+  "FXEmpire 2026-11-29",
+  "Kitco 2026-11-30",
+  "goldprice.com 2026-11-30",
+  "Saxo Morning Brew 2026-11-30",
+  "dipprofit 2026-11-29",
+  "Longbridge 2026-11-27",
+  "1Trader 2026-11-28",
+  "EA results feed 2026-11-27 17:32"
  ],
  "th": {
-  "headline": "ทองย่อจาก 3,686 มาราว 3,637 ช่วงสหรัฐครึ่งวัน ยังบวก 2%",
-  "bias_note": "กลางๆ ดีดแล้วย่อ ตลาดให้ Fed ขึ้นดอก",
+  "headline": "ทองราว 3,656 หลังสัปดาห์บวก 3.25% ติดต้าน 3,704 รอ Fed และ NFP",
+  "bias_note": "กลางๆ ดีดแล้วชะลอ ตลาดให้ Fed ขึ้นดอก",
   "summary": [
-   "Kitco ทั้งวัน 3,569.60-3,686.00 ล่าสุด 3,637.20 (+2.01%) ตอน 21:29 น.",
-   "Reuters 3,635.81 ตอน 21:34 น. หลังขึ้นเกิน 3% ดอลลาร์และบอนด์ยีลด์กดราคา",
-   "แผน A Sell Stop 3,661 ราคาลงผ่านแล้ว แต่ไม่รู้ว่าโดน SL 3,681 ก่อนหรือไม่ (สูงสุด 3,686)",
-   "EA ตอน 17:32 น. ไม่ตั้งแผน A ให้ (ถูกกรอง) ไม่มีไม้เปิด ตรวจในแอปอีกครั้ง",
-   "ไม่ตั้งจุดเข้าใหม่ ตลาดศุกร์บาง COMEX ปิด 02:45 น. แผนถัดไปเช้าวันจันทร์"
+   "ศุกร์ปิดราว 3,653 (+2.4%) ทั้งสัปดาห์ +3.25% แต่ทั้งเดือน พ.ย. ยังลบราว 6%",
+   "จันทร์ 3,673.99 ตอน 10:24 น. กรอบ 3,645.70-3,703.70 ล่าสุด 3,655.93 (16:53 น.)",
+   "ตลาดให้ Fed ขึ้นดอก 9 ธ.ค. ราว 99% ดอลลาร์ 104.1 ใกล้สูงสุด 20 เดือน",
+   "แนวต้าน 3,674 3,690-3,697 3,703.70 3,742 แนวรับ 3,645.70 3,606 3,569.60",
+   "สัปดาห์นี้ ISM อังคาร ADP พุธ ISM บริการ พฤหัส NFP ศุกร์ ยกเลิกออเดอร์ก่อน 20:00 น. อังคาร"
   ],
-  "invalid": "ปิด 1 ชม. เหนือ 3,686 ไปทาง 3,750 หลุด 3,608 กลับไปหา 3,570",
-  "review_text": "แผนสุดท้าย r2 Sell Stop 3,548 ไม่ถูกเปิด ขาดอีก 3.4 (ต่ำสุด 3,551.40) ไม้ Buy r0 3,594.27 และ Sell r1 3,556.97 ยังเปิดทั้งคู่ ลบรวม 37.50 ยังไม่โดน SL หรือ TP",
-  "session_note": "ลอนดอน+ครึ่งแรกสหรัฐ ทองแตะ 3,686 แล้วย่อมา 3,637 แผน A ราคาผ่านจุดเข้า แต่ EA ไม่ได้ตั้งให้",
-  "rev_note": "ไม่ตั้งจุดเข้า เพราะศุกร์หลังเที่ยง ET (กฎ 7b) ไม่มีข้อมูลจุดสูงต่ำ 1 ชม. ตลาดใกล้ปิดสุดสัปดาห์"
+  "invalid": "เหนือ 3,681 มุมมองขายใช้ไม่ได้ ปิด 1 ชม. เหนือ 3,704 ไปทาง 3,742",
+  "review_text": "r2 ไม่มีจุดเข้า r0 Sell Stop 3,548 ไม่ถูกเปิด r1 Sell Stop 3,661 ราคาผ่าน แต่ไม่รู้ว่าโดน SL 3,681 ก่อนไหม (สูงสุด 3,686) EA ไม่ได้ตั้ง",
+  "session_note": "ศุกร์ทอง 3,569.60-3,686 ปิดราว 3,653 (+2.4%) หุ้น AI ฟื้น แผน r1 ราคาผ่านจุดเข้า แต่ผลไม่ชัด EA ไม่ได้เปิด",
+  "rev_note": ""
  }
 }
