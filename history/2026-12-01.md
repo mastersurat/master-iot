@@ -1,5 +1,35 @@
 # XAUUSD Gold Brief — อังคาร 1 ธ.ค. 2026 (06:45 น.)
 
+## อัปเดตปิดตลาดลอนดอน (00:08 น.)
+**สรุปช่วงลอนดอน:** ทองขึ้นต่อจากเอเชีย 3,656.04 เวลา 16:18 น. · ราว 3,668 เวลา 19:54 น. (FinanceFeeds) · สูงสุดของวัน 3,677.20 (Kitco ไม่ระบุเวลา, Newsquawk กรอบ 3,587–3,678) · 22:00 น. ISM ภาคการผลิต 55.4 (คาด 55 ก่อนหน้า 55.5 ดัชนีราคา 70.2) · JOLTS 7.739 ล้าน (คาด 7.46 ล้าน) ดีกว่าคาด · ดอลลาร์ทำสูงใหม่ 104.52 · ทองร่วงไป 3,619.36 ทันทีหลังข่าว (Kitco) ล่าสุด 3,609.76 (−0.48%, Trading Economics ไม่ระบุเวลา) · ตลาดให้ Fed ขึ้นดอก 9 ธ.ค. ราว 92–95%
+
+**ผลของแผนก่อนหน้า (r1):**
+- A Buy Stop 3,659 — **ถูกเปิด** ระหว่าง 16:18–19:54 น. (3,656.04 → ราว 3,668) · ไม่ถึง TP1 3,699 (สูงสุด 3,677.20) · หลังข่าวราคาลงต่ำกว่า 3,626 จึง **โดน SL 3,626** (ขาดทุนบนกระดาษ 33)
+- B Buy Limit 3,642 — ไม่มีแหล่งไหนแสดงราคาลงถึง 3,642 ก่อนยกเลิก 20:00 น. **ไม่ถูกเปิด** · ถ้าไม่ได้ยกเลิก อาจถูกเปิดหลังข่าวและยังเปิดอยู่ (SL 3,602 ยังไม่เห็นว่าโดน)
+- Buy Stop 3,652 ของ r0 (SL 3,616) ถ้ายังเปิดอยู่ น่าจะโดน SL แล้ว (ราคาล่าสุด 3,609.76)
+
+**ราคาอ้างอิง 3,609.76 · มุมมอง: ขาลง (Bearish)** — ขึ้นไป 3,677 แล้วกลับลงทั้งหมด ข้อมูลจ้างงานแข็ง ดอลลาร์ทำสูงใหม่
+
+### แผนใหม่ช่วงนิวยอร์กที่เหลือ (ถึงปิดตลาด 05:00 น.)
+| Plan | Side | Type | Entry | SL | TP1 | TP2 | เงื่อนไข |
+|---|---|---|---|---|---|---|---|
+| A | SELL | — | ไม่มี | — | — | — | Sell Stop ราว 3,605 ต้องใช้ SL 32 (3,637) แต่ TP1 ได้แค่ 3,590 ก่อน 3,587.20 · R:R 0.47 ต่ำกว่า 0.5 · ข้าม |
+| B | BUY | — | ไม่มี | — | — | — | Buy Stop เหนือ 3,619.36 ห่างราคา ~13 เกิน 10 (กฎ 7b หลังข่าวใหญ่) และสวนมุมมอง · ข้าม |
+
+ไม่มีจุดเข้ารอบนี้ ตามกฎ 7b (หลังข่าวใหญ่ จุดเข้าต้องห่างไม่เกิน 10 และสร้างจากจุดสูง/ต่ำในชั่วโมงล่าสุด ซึ่งไม่มีแหล่งระบุเวลา) · แผนถัดไปมากับ brief เช้า 06:41 น.
+
+**จุดที่แผนใช้ไม่ได้:** ปิด 1 ชม. เหนือ 3,630 มุมมองขายใช้ไม่ได้ · เหนือ 3,677.20 ไปทาง 3,700
+
+**แนวต้าน:** 3,629.94 · 3,677.20 · 3,700   **แนวรับ:** 3,600 / 3,594 (Fib 23.6%) · 3,587.20 (ต่ำสุดวันนี้) · 3,558.34
+
+**ข่าวที่รออยู่ (เวลาไทย):** พุธ 20:15 ADP · พฤหัส 20:30 Jobless claims · พฤหัส 22:00 ISM ภาคบริการ (ห้ามมีออเดอร์ 20:00–22:30 กฎ 8) · ศุกร์ 20:30 NFP · พฤหัส 10 ธ.ค. 02:00 FOMC
+
+ออเดอร์ที่ตั้งตามแผนก่อนหน้ายังอยู่ ตรวจสอบและยกเลิกเองได้ในแอป Gold Brief (ระบบไม่ยกเลิกให้อัตโนมัติ)
+
+แหล่งข้อมูลรอบนี้: [Kitco: Gold turns negative after ISM 55.4](https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices) · [Kitco precious metals](https://www.kitco.com/price/precious-metals) · [Newsquawk EU wrap](https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---1st-december-2026) · [FinanceFeeds](https://financefeeds.com/gold-price-today-3668-tuesday-rebounds-as-dollar-eases-from-20-month-high-bull-3785-bear-3594/) · [Trading Economics](https://tradingeconomics.com/commodity/gold) · [The Library](https://thelibraryestate.com/precious-metals-daily-briefing-gold-recovers-above-3650-as-dollar-eases-ahead-of-jobs-data-dec-1-2026/) · [USAGOLD](https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/) · [FXEmpire](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-wgc-calls-dollar-stretched-can-gold-clear-3690-1648729) · [IndexBox](https://www.indexbox.io/blog/gold-tests-support-as-us-job-openings-beat-forecasts/) · [Finobird JOLTS](https://finobird.com/calendar/economic/us-u-s-jolts-job-openings-2026-12-01/)
+
+---
+
 ## อัปเดตปิดตลาดเอเชีย (16:08 น.)
 **สรุปช่วงเอเชีย:** ช่วงเช้าทองหลุด 3,600 (Newsquawk) แนวรับราว 3,587 (FinScans) · 3,602 เวลา 09:28 น. (Reuters ผ่าน ANC) · 3,628.79 เวลา 11:24 น. (Reuters) · เด้งขึ้นราว 3,646 เวลา 14:38 น. (Swissquote ผ่าน ANC) · ล่าสุด 3,654.93 (+0.77%, Trading Economics CFD) · ดอลลาร์พักหลังเดือน พ.ย. ขึ้นแรงสุดตั้งแต่ ก.ค. 2025 · ตลาดให้ Fed ขึ้นดอก 9 ธ.ค. ราว 94% (CME ผ่าน Reuters)
 
