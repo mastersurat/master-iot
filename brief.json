@@ -1,98 +1,91 @@
 {
  "v": 1,
- "date": "2026-12-01",
- "generated": "2026-12-02 00:08 +07",
- "rev": 2,
- "session": "LONDON_CLOSE",
- "session_note": "London ran to 3,677.20 then ISM 55.4/JOLTS 7.74M sank it to ~3,610; A buy 3,659 filled, SL 3,626 hit; B 3,642 not hit by 20:00",
- "rev_note": "Bearish after failed 3,677 rally and hawkish data; no entry: rule 7b (post-ISM), sell stop TP1 RR <0.5 into 3,600-3,587",
- "price_ref": 3609.76,
+ "date": "2026-12-02",
+ "generated": "2026-12-02 06:46 +07",
+ "rev": 0,
+ "session": "NY_CLOSE",
+ "session_note": "NY: ISM/JOLTS beat sank gold ~3,655 -> ~3,606, close ~3,605.60 (-0.56%); day 3,587-3,677. 3 stops filled and lost; EA offline",
+ "rev_note": "",
+ "price_ref": 3601.7,
  "bias": "BEARISH",
- "bias_note": "Rally to 3,677 failed; strong JOLTS, DXY 104.52 peak",
- "headline": "Gold ~3,610 after London high 3,677 reversed on ISM/JOLTS; ADP Wed 20:15, NFP Fri",
+ "bias_note": "Failed 3,677 rally; 10y 5.05%, DXY 104.72",
+ "headline": "Gold ~3,602 after strong ISM/JOLTS; dollar at highest since Mar 2025; ADP 20:15 BKK",
  "summary": [
-  "London: 3,656.04 at 16:18 BKK, ~3,668 at 19:54 BKK (FinanceFeeds); day high 3,677.20 (Kitco, untimed)",
-  "22:00 BKK: ISM mfg 55.4 vs 55 exp, prices 70.2; JOLTS 7.739M vs 7.46M (Newsquawk); DXY fresh peak 104.52",
-  "Gold 3,619.36 just after the data (Kitco), latest 3,609.76 (-0.48%, Trading Economics, untimed)",
-  "r1 A buy stop 3,659 filled before 20:00, TP1 3,699 not reached (high 3,677.20), SL 3,626 hit after data",
-  "r1 B buy limit 3,642 not seen before 20:00 cancel; r0 B buy 3,652 (if open) likely stopped at 3,616",
-  "No new entry (rule 7b, RR<0.5 into 3,600/3,594/3,587.20); hike Dec 9 ~92-95% (CME); next plan 06:41"
+  "Tue 3,587.20-3,677.20 (Kitco); close ~3,605.60 (-0.56%), bottom 20% of the range; 3,601.70 at 06:35 BKK",
+  "ISM mfg 55.4 vs 55.0, JOLTS 7.739M vs 7.45M; gold ~3,655 -> ~3,610 in 15 min (Wisevoter)",
+  "10y 5.05%, DXY 104.72 highest since Mar 2025 (FXEmpire); Dec 9 hike 94% (CME via FinScans)",
+  "Res 3,613 (200 SMA), 3,642 (50 SMA), 3,677.20; sup 3,587.20, 3,558, 3,527-3,566 zone",
+  "Thu ISM services 22:00 BKK: orders off by Thu 20:00 (rule 8); NFP Fri 20:30, FOMC Dec 10 02:00"
  ],
  "events": [
   "Wed 20:15 BKK  ADP",
-  "Thu 20:30 BKK  Jobless claims",
   "Thu 22:00 BKK  ISM services",
-  "Fri 20:30 BKK  US NFP (Nov)",
-  "Thu 10 Dec 02:00 BKK  FOMC"
+  "Fri 20:30 BKK  US NFP (Nov)"
  ],
  "levels": {
   "r": [
-   3629.94,
-   3677.2,
-   3700.0
+   3613.0,
+   3642.0,
+   3677.2
   ],
   "s": [
-   3594.0,
    3587.2,
-   3558.34
+   3558.05,
+   3526.83
   ]
  },
  "plans": [
   {
    "id": "A",
    "side": "SELL",
-   "type": "NONE",
-   "entry": 0,
-   "sl": 0,
-   "tp1": 0,
-   "tp2": 0,
-   "note": "Sell stop ~3,605 (4.8 under 3,609.76) needs SL 32 to 3,637; TP1 3,590 inside 3,587.20 = RR 0.47 (<0.5); skip, rule 7b"
+   "type": "STOP",
+   "entry": 3584.0,
+   "sl": 3619.0,
+   "tp1": 3562.0,
+   "tp2": 3530.0,
+   "note": "3.2 under 3,587.20 low, 17.7 off; SL 35; RR 0.63/1.54"
   },
   {
    "id": "B",
    "side": "BUY",
-   "type": "NONE",
-   "entry": 0,
-   "sl": 0,
-   "tp1": 0,
-   "tp2": 0,
-   "note": "Counter buy stop over post-data 3,619.36 is ~13 from ref (>10, rule 7b) against bias; no 1h high/low known; skip, see 06:41"
+   "type": "STOP",
+   "entry": 3620.0,
+   "sl": 3590.0,
+   "tp1": 3638.0,
+   "tp2": 3664.0,
+   "note": "Over 3,613 SMA/3,616.52, 18.3 off; SL 30; RR 0.6/1.47"
   }
  ],
- "invalid": "Bear view void on 1h close above 3,630; above 3,677.20 targets 3,700",
- "risk_note": "No entry this revision (rule 7b after ISM/JOLTS). r1 B 3,642 should have been cancelled 20:00; if left live it may be open (SL 3,602). Orders from earlier revisions are not cancelled automatically. Scenario analysis from public sources. Not financial advice.",
- "lesson_applied": "Rule 7b (post-ISM: entries <=10 from ref from a 1h high/low, none known); RR<0.5 skip as 11-30 r1; rule 8 checked (ADP not high-impact)",
+ "invalid": "Bear view void on 1h close above 3,630; above 3,677.20 opens 3,700",
+ "risk_note": "TP1 RR ~0.6 (<1.2): next levels sit close. A SL 3,619 < B entry and B SL 3,590 > A entry, so both cannot be open together. Cancel pending orders by Thu 20:00 BKK and close fills short of TP1 (rule 8, ISM svcs). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
+ "lesson_applied": "11-30 failed-break: stop 3.2 under low; rules 4/5/6; rule 8 now covers open fills",
  "review": {
-  "for_date": "2026-11-30",
+  "for_date": "2026-12-01",
   "result": "NOT_TRIGGERED",
-  "text": "Final r1: A none; B sell limit 3,644 not seen after 00:15 (3,625.80-3,632.89). r0 A sell stop 3,642 filled, TP1 3,610 hit (low 3,607.70), TP2 3,573 not; EA offline."
+  "text": "Final r2: no entry. r0 A sell 3,604 filled, TP1 3,584 missed by 3.2, SL 3,640 hit; r0 B buy 3,652 and r1 A buy 3,659 filled, SLs hit after ISM/JOLTS; r1 B not filled. EA offline."
  },
  "sources": [
-  "Kitco ISM article 2026-12-01 10:02 ET",
-  "Kitco precious metals page 2026-12-01 10:01 ET",
-  "Newsquawk European wrap 2026-12-01 15:25 UTC",
-  "FinanceFeeds 2026-12-01 13:17 GMT",
+  "Kitco 2026-12-01 18:35 ET",
+  "FXEmpire 2026-12-01 20:20 GMT",
+  "FinScans 2026-12-01 18:39 UTC",
+  "TradingNews 2026-12-01",
+  "Wisevoter 2026-12-01 17:29 UTC",
   "Trading Economics 2026-12-01",
-  "The Library (Reuters, Kitco) 2026-12-01 07:12 PT",
-  "USAGOLD 2026-12-01",
-  "FXEmpire 2026-12-01 06:22 GMT",
-  "IndexBox 2026-12-01",
-  "Finobird JOLTS 2026-12-01"
+  "IndexBox 2026-12-01"
  ],
  "th": {
-  "headline": "ทองราว 3,610 หลังขึ้นไป 3,677 แล้วร่วงเพราะ ISM และ JOLTS ดีกว่าคาด",
-  "bias_note": "ขาลง เด้งไม่ผ่าน ข้อมูลจ้างงานแข็ง",
+  "headline": "ทองราว 3,602 หลัง ISM และ JOLTS ดีกว่าคาด ดอลลาร์ทำสูงใหม่ 104.72",
+  "bias_note": "ขาลง เด้งไม่ผ่าน 3,677 บอนด์ 5.05%",
   "summary": [
-   "ลอนดอน 3,656.04 เวลา 16:18 น. ราว 3,668 เวลา 19:54 น. สูงสุดของวัน 3,677.20",
-   "22:00 น. ISM 55.4 (คาด 55) JOLTS 7.739 ล้าน (คาด 7.46) ดอลลาร์ทำสูงใหม่ 104.52",
-   "หลังข่าว ทอง 3,619.36 (Kitco) ล่าสุด 3,609.76 (-0.48%) ตาม Trading Economics",
-   "แผน A Buy Stop 3,659 ถูกเปิดก่อน 20:00 น. ไม่ถึง TP1 3,699 แล้วโดน SL 3,626 หลังข่าว",
-   "แผน B Buy Limit 3,642 ไม่ถูกเปิดก่อน 20:00 น. Buy 3,652 (r0) ถ้าเปิด น่าจะโดน SL 3,616",
-   "ไม่มีจุดเข้า (กฎ 7b R:R ต่ำ) Fed ขึ้นดอก 9 ธ.ค. ราว 92-95% แผนใหม่ 06:41 น."
+   "อังคาร กรอบ 3,587.20-3,677.20 ปิดราว 3,605.60 (-0.56%) ช่วงล่างของกรอบ",
+   "ISM 55.4 (คาด 55) JOLTS 7.739 ล้าน ทองร่วงจาก 3,655 ไป 3,610 ใน 15 นาที",
+   "บอนด์ 10 ปี 5.05% ดอลลาร์ 104.72 สูงสุดตั้งแต่ มี.ค. 2025 Fed ขึ้นดอก 94%",
+   "ต้าน 3,613 3,642 3,677.20 รับ 3,587.20 3,558 โซน 3,527-3,566",
+   "พฤหัส ISM บริการ 22:00 น. ยกเลิกออเดอร์ก่อน 20:00 น. ศุกร์ NFP 20:30 น."
   ],
   "invalid": "ปิด 1 ชม. เหนือ 3,630 มุมมองขายใช้ไม่ได้ เหนือ 3,677.20 ไปทาง 3,700",
-  "review_text": "แผนสุดท้าย r1 Sell Limit 3,644 ไม่ถูกเปิด r0 Sell Stop 3,642 ถูกเปิด ถึง TP1 3,610 (ต่ำสุด 3,607.70) ไม่ถึง TP2 ไม่โดน SL แต่ EA ออฟไลน์ ไม่ได้เทรดจริง",
-  "session_note": "ลอนดอนขึ้นถึง 3,677.20 แล้วร่วงหลัง ISM/JOLTS ไปราว 3,610 แผน A เปิดแล้วโดน SL 3,626 แผน B ไม่ถูกเปิด",
-  "rev_note": "เปลี่ยนเป็นขาลง เพราะเด้งไม่ผ่านและข่าวแข็ง ไม่มีจุดเข้า เพราะหลังข่าวใหญ่ (กฎ 7b) และ R:R ต่ำ"
+  "review_text": "แผนสุดท้าย r2 ไม่มีจุดเข้า r0 Sell 3,604 เปิดแล้ว ขาด TP1 3.2 โดน SL r0 Buy 3,652 และ r1 Buy 3,659 เปิดแล้วโดน SL หลังข่าว ISM EA ออฟไลน์",
+  "session_note": "นิวยอร์ก ISM/JOLTS ดีกว่าคาด ทองร่วงจาก 3,655 ไป 3,606 ปิดราว 3,605.60 แผนเมื่อวานเปิด 3 ไม้ โดน SL ทั้งหมด",
+  "rev_note": ""
  }
 }
