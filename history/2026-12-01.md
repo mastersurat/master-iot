@@ -1,5 +1,32 @@
 # XAUUSD Gold Brief — อังคาร 1 ธ.ค. 2026 (06:45 น.)
 
+## อัปเดตปิดตลาดเอเชีย (16:08 น.)
+**สรุปช่วงเอเชีย:** ช่วงเช้าทองหลุด 3,600 (Newsquawk) แนวรับราว 3,587 (FinScans) · 3,602 เวลา 09:28 น. (Reuters ผ่าน ANC) · 3,628.79 เวลา 11:24 น. (Reuters) · เด้งขึ้นราว 3,646 เวลา 14:38 น. (Swissquote ผ่าน ANC) · ล่าสุด 3,654.93 (+0.77%, Trading Economics CFD) · ดอลลาร์พักหลังเดือน พ.ย. ขึ้นแรงสุดตั้งแต่ ก.ค. 2025 · ตลาดให้ Fed ขึ้นดอก 9 ธ.ค. ราว 94% (CME ผ่าน Reuters)
+
+**ผลของแผนก่อนหน้า (r0):**
+- A Sell Stop 3,604 — ถูกเปิดช่วงเช้า (ราคาหลุด 3,600) · ไม่มีแหล่งยืนยันว่าถึง TP1 3,584 (ต่ำสุดที่อ้างถึงราว 3,587) · ราคาเด้งขึ้นถึง 3,646 จึงโดน SL 3,640 (ขาดทุนบนกระดาษ 36)
+- B Buy Stop 3,652 — น่าจะถูกเปิด (Trading Economics 3,653.80–3,654.93 ไม่ระบุเวลา) · SL 3,616 ยังไม่โดน · ยังไม่ถึง TP1 3,696 · ถ้าเปิดอยู่ ให้ดูแลเองในแอป
+
+**ราคาอ้างอิง 3,654.90 · มุมมอง: กลางๆ (Neutral)** — เอเชียกลับตัวจากใต้ 3,600 แต่ปัจจัยหลัก (Fed ขึ้นดอก ดอลลาร์ บอนด์) ยังกดดัน
+
+### แผนใหม่ช่วงลอนดอน (ยกเลิกทุกออเดอร์ก่อน 20:00 น.)
+| Plan | Side | Type | Entry | SL | TP1 | TP2 | เงื่อนไข |
+|---|---|---|---|---|---|---|---|
+| A | BUY | STOP | 3,659 | 3,626 | 3,699 | 3,725 | เหนือราคาสูงสุดที่เห็นช่วงเอเชีย 3,654.93 อยู่ 4 · SL 33 (1/3 ของกรอบ 96) ใต้ 3,628.79 · TP1 ก่อน 3,703.70 · RR 1.21/2.0 |
+| B | BUY | LIMIT | 3,642 | 3,602 | 3,699 | 3,725 | รอย่อทดสอบโซน 3,646–3,640 ห่าง 12.9 · SL ใต้ 3,607.70 อยู่ 5.7 · RR 1.43/2.08 |
+
+ไม่มีแผนฝั่งขาย เพราะ B เดิม (Buy 3,652) อาจยังเปิดอยู่ SL 3,616 จุดขายต้องอยู่ต่ำกว่า 3,616 ซึ่งห่างเกิน 25 (กฎ 4)
+
+**จุดที่แผนใช้ไม่ได้:** ปิด 1 ชม. ต่ำกว่า 3,628 มุมมองซื้อใช้ไม่ได้ · หลุด 3,600 เปิดทาง 3,587 และ 3,558
+
+**ข่าวที่รออยู่ (เวลาไทย):** อังคาร 22:00 ISM ภาคการผลิต · JOLTS (ห้ามมีออเดอร์ 20:00–22:30 กฎ 8) · พุธ 20:15 ADP · พฤหัส 22:00 ISM ภาคบริการ · ศุกร์ 20:30 NFP (คาด 90k) · พฤหัส 10 ธ.ค. 02:00 FOMC
+
+ออเดอร์ที่ตั้งตามแผนก่อนหน้ายังอยู่ ตรวจสอบและยกเลิกเองได้ในแอป Gold Brief (ระบบไม่ยกเลิกให้อัตโนมัติ)
+
+แหล่งข้อมูลรอบนี้: [Business Recorder (Reuters)](https://www.brecorder.com/news/40451512/gold-steadies-as-markets-await-us-jobs-data) · [ANC Trading](https://ancstockinvestments.com/blog/2026/12/01/gold-starts-december-under-pressure/) · [Newsquawk via StockNow](https://stocknow.ai/en/breaking-news/b5xgpdz17oqs2exgblnflg8y/newsquawk-daily-european-opening-news-1st-december-2026) · [FinScans](https://finscans.com/news/2026/12/01/gold-rebounds-to-3587-as-us-dollar-pauses-after-record) · [สมาคมค้าทองคำ](https://gtadmin.goldtraders.or.th/gold-falls-dollar-yields-jolts-ism-december-1-2026/) · [Mitrade](https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-fed-hike-hormuz-stanchart) · [Trading Economics](https://tradingeconomics.com/commodity/gold) · [Upstox](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-1-mcx-gold-prices-mcx-silver-rates-today-comex-gold-comex-silver-gold-prices-today-bullions-market-silver-prices-today-gold-city-prices-us-pmi-data/liveblog-204208/)
+
+---
+
 ## อัปเดตปิดตลาดนิวยอร์ก
 จันทร์ 30 พ.ย. ทองขึ้นไปแตะ 3,703.09 ช่วงเช้าเอเชีย แต่ยืนเหนือ 3,700 ไม่ได้ แล้วไหลลงทั้งช่วงลอนดอนและนิวยอร์ก กรอบวัน 3,607.70–3,703.70 (Kitco) · 3,625.80 ตอน 05:10 น. (−27.20, −0.74%) · ทั้งเดือน พ.ย. ลบราว 6.3% เป็นเดือนที่สามติด · ตัวกดดัน: Chicago PMI 57.4 ดีกว่าคาด บอนด์ 10 ปีขึ้นไปราว 4.98% ดอลลาร์ใกล้สูงสุดของปี ตลาดให้ Fed ขึ้นดอกเบี้ย ธ.ค. ราว 96% · แผน r0 Sell Stop 3,642 ถูกเปิดและถึง TP1 3,610 ส่วนแผนสุดท้าย r1 (Sell Limit 3,644) ไม่ถูกเปิด
 
