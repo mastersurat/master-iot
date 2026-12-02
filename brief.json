@@ -1,91 +1,91 @@
 {
  "v": 1,
  "date": "2026-12-02",
- "generated": "2026-12-02 06:46 +07",
- "rev": 0,
- "session": "NY_CLOSE",
- "session_note": "NY: ISM/JOLTS beat sank gold ~3,655 -> ~3,606, close ~3,605.60 (-0.56%); day 3,587-3,677. 3 stops filled and lost; EA offline",
- "rev_note": "",
- "price_ref": 3601.7,
- "bias": "BEARISH",
- "bias_note": "Failed 3,677 rally; 10y 5.05%, DXY 104.72",
- "headline": "Gold ~3,602 after strong ISM/JOLTS; dollar at highest since Mar 2025; ADP 20:15 BKK",
+ "generated": "2026-12-02 16:20 +07",
+ "rev": 1,
+ "session": "ASIA_CLOSE",
+ "session_note": "Asia 3,569.90-3,627.50 (Kitco): broke 3,587.20 low, rebounded ~57; A filled, SL hit; B filled, likely open",
+ "rev_note": "NEUTRAL after failed break under 3,587; A buy stop over Asia high; no sell: old B long may be open, sell stop >25 off",
+ "price_ref": 3624.3,
+ "bias": "NEUTRAL",
+ "bias_note": "Failed break under 3,587; dollar/yields hawkish",
+ "headline": "Gold back to ~3,624 after Asia flush to 3,569.90; ADP 20:15 BKK, NFP Fri",
  "summary": [
-  "Tue 3,587.20-3,677.20 (Kitco); close ~3,605.60 (-0.56%), bottom 20% of the range; 3,601.70 at 06:35 BKK",
-  "ISM mfg 55.4 vs 55.0, JOLTS 7.739M vs 7.45M; gold ~3,655 -> ~3,610 in 15 min (Wisevoter)",
-  "10y 5.05%, DXY 104.72 highest since Mar 2025 (FXEmpire); Dec 9 hike 94% (CME via FinScans)",
-  "Res 3,613 (200 SMA), 3,642 (50 SMA), 3,677.20; sup 3,587.20, 3,558, 3,527-3,566 zone",
-  "Thu ISM services 22:00 BKK: orders off by Thu 20:00 (rule 8); NFP Fri 20:30, FOMC Dec 10 02:00"
+  "Wed Asia 3,569.90-3,627.50 (Kitco); bid 3,624.30 at 15:39 BKK, +18.70 (+0.52%) vs 3,605.60",
+  "Broke Tue low 3,587.20 (3,586.70 at 09:49 BKK, Reuters) to 3,569.90, then ~57 rebound to near the high",
+  "Dollar near 21-month high, 10y ~5.07%; Fed hike next week 88% for 25bp, 11.6% for 50bp (CME via Reuters)",
+  "Old A sell 3,584 filled, TP1 3,562 missed by 7.9, SL 3,619 hit; old B buy 3,620 filled, likely open (SL 3,590)",
+  "ADP 20:15 BKK is not high-impact; ISM services Thu 22:00: orders off Thu 20:00 (rule 8); NFP Fri 20:30"
  ],
  "events": [
   "Wed 20:15 BKK  ADP",
   "Thu 22:00 BKK  ISM services",
-  "Fri 20:30 BKK  US NFP (Nov)"
+  "Fri 20:30 BKK  US NFP (Nov)",
+  "Thu 12-10 02:00 BKK  FOMC"
  ],
  "levels": {
   "r": [
-   3613.0,
-   3642.0,
+   3627.5,
+   3656.04,
    3677.2
   ],
   "s": [
+   3600.0,
    3587.2,
-   3558.05,
-   3526.83
+   3569.9
   ]
  },
  "plans": [
   {
    "id": "A",
-   "side": "SELL",
+   "side": "BUY",
    "type": "STOP",
-   "entry": 3584.0,
-   "sl": 3619.0,
-   "tp1": 3562.0,
-   "tp2": 3530.0,
-   "note": "3.2 under 3,587.20 low, 17.7 off; SL 35; RR 0.63/1.54"
+   "entry": 3631.0,
+   "sl": 3595.0,
+   "tp1": 3652.0,
+   "tp2": 3673.0,
+   "note": "3.5 over Asia high 3,627.50, 6.7 off; SL 5 under 3,600; TP 4 inside 3,656.04/3,677.20; RR 0.58/1.17"
   },
   {
    "id": "B",
-   "side": "BUY",
-   "type": "STOP",
-   "entry": 3620.0,
-   "sl": 3590.0,
-   "tp1": 3638.0,
-   "tp2": 3664.0,
-   "note": "Over 3,613 SMA/3,616.52, 18.3 off; SL 30; RR 0.6/1.47"
+   "side": "SELL",
+   "type": "NONE",
+   "entry": 0,
+   "sl": 0,
+   "tp1": 0,
+   "tp2": 0,
+   "note": "Old B long 3,620 may be open: sell must sit under its SL 3,590 = 34 off (rule 4); no tested level for a limit"
   }
  ],
- "invalid": "Bear view void on 1h close above 3,630; above 3,677.20 opens 3,700",
- "risk_note": "TP1 RR ~0.6 (<1.2): next levels sit close. A SL 3,619 < B entry and B SL 3,590 > A entry, so both cannot be open together. Cancel pending orders by Thu 20:00 BKK and close fills short of TP1 (rule 8, ISM svcs). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
- "lesson_applied": "11-30 failed-break: stop 3.2 under low; rules 4/5/6; rule 8 now covers open fills",
+ "invalid": "Buy view void on 1h close below 3,600; under 3,569.90 reopens 3,527-3,558",
+ "risk_note": "TP1 RR 0.58 (<1.2): 3,656.04 sits close. Old B buy 3,620 likely open (SL 3,590, TP1 3,638): manage by hand; A adds to it. Cancel pending by Thu 20:00 BKK and close fills short of TP1 (rule 8, ISM svcs). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
+ "lesson_applied": "Rules 1/2/4/5/6/8; 11-25 hammer -> NEUTRAL; 11-26 no opposite entry vs open B; 11-16 TP1 RR >= 0.5",
  "review": {
   "for_date": "2026-12-01",
   "result": "NOT_TRIGGERED",
   "text": "Final r2: no entry. r0 A sell 3,604 filled, TP1 3,584 missed by 3.2, SL 3,640 hit; r0 B buy 3,652 and r1 A buy 3,659 filled, SLs hit after ISM/JOLTS; r1 B not filled. EA offline."
  },
  "sources": [
-  "Kitco 2026-12-01 18:35 ET",
-  "FXEmpire 2026-12-01 20:20 GMT",
-  "FinScans 2026-12-01 18:39 UTC",
-  "TradingNews 2026-12-01",
-  "Wisevoter 2026-12-01 17:29 UTC",
-  "Trading Economics 2026-12-01",
-  "IndexBox 2026-12-01"
+  "Kitco spot 2026-12-02 03:39 ET",
+  "Reuters via Business Recorder 2026-12-02 02:49 GMT",
+  "Wisevoter 2026-12-02 05:19 UTC",
+  "Business Standard 2026-12-02 11:57 IST",
+  "Sunday Guardian 2026-12-02 07:22 UTC",
+  "Mitrade 2026-12-02"
  ],
  "th": {
-  "headline": "ทองราว 3,602 หลัง ISM และ JOLTS ดีกว่าคาด ดอลลาร์ทำสูงใหม่ 104.72",
-  "bias_note": "ขาลง เด้งไม่ผ่าน 3,677 บอนด์ 5.05%",
+  "headline": "ทองกลับมาราว 3,624 หลังร่วงไป 3,569.90 ช่วงเอเชีย คืนนี้ ADP 20:15 น.",
+  "bias_note": "กลางๆ หลุด 3,587 ไม่ได้ไปต่อ",
   "summary": [
-   "อังคาร กรอบ 3,587.20-3,677.20 ปิดราว 3,605.60 (-0.56%) ช่วงล่างของกรอบ",
-   "ISM 55.4 (คาด 55) JOLTS 7.739 ล้าน ทองร่วงจาก 3,655 ไป 3,610 ใน 15 นาที",
-   "บอนด์ 10 ปี 5.05% ดอลลาร์ 104.72 สูงสุดตั้งแต่ มี.ค. 2025 Fed ขึ้นดอก 94%",
-   "ต้าน 3,613 3,642 3,677.20 รับ 3,587.20 3,558 โซน 3,527-3,566",
-   "พฤหัส ISM บริการ 22:00 น. ยกเลิกออเดอร์ก่อน 20:00 น. ศุกร์ NFP 20:30 น."
+   "พุธ เอเชีย กรอบ 3,569.90-3,627.50 ล่าสุด 3,624.30 เวลา 15:39 น. +0.52%",
+   "หลุดต่ำสุดเมื่อวาน 3,587.20 ไปถึง 3,569.90 แล้วเด้งกลับราว 57 จุด ใกล้จุดสูงสุด",
+   "ดอลลาร์ใกล้สูงสุด 21 เดือน บอนด์ 10 ปีราว 5.07% Fed ขึ้นดอก 25bp 88%",
+   "แผน A เดิม Sell 3,584 เปิดแล้ว โดน SL 3,619 แผน B Buy 3,620 เปิดแล้ว น่าจะยังถืออยู่",
+   "ADP 20:15 น. ไม่ใช่ข่าวแรง ISM บริการ พฤหัส 22:00 น. ยกเลิกออเดอร์ก่อน 20:00 น."
   ],
-  "invalid": "ปิด 1 ชม. เหนือ 3,630 มุมมองขายใช้ไม่ได้ เหนือ 3,677.20 ไปทาง 3,700",
+  "invalid": "ปิด 1 ชม. ต่ำกว่า 3,600 แผนซื้อใช้ไม่ได้ หลุด 3,569.90 ไปทาง 3,527",
   "review_text": "แผนสุดท้าย r2 ไม่มีจุดเข้า r0 Sell 3,604 เปิดแล้ว ขาด TP1 3.2 โดน SL r0 Buy 3,652 และ r1 Buy 3,659 เปิดแล้วโดน SL หลังข่าว ISM EA ออฟไลน์",
-  "session_note": "นิวยอร์ก ISM/JOLTS ดีกว่าคาด ทองร่วงจาก 3,655 ไป 3,606 ปิดราว 3,605.60 แผนเมื่อวานเปิด 3 ไม้ โดน SL ทั้งหมด",
-  "rev_note": ""
+  "session_note": "เอเชีย กรอบ 3,569.90-3,627.50 หลุด 3,587 แล้วเด้งแรง แผน A เปิดแล้วโดน SL แผน B เปิดแล้ว น่าจะยังถืออยู่",
+  "rev_note": "มุมมองกลางๆ หลุดแนวรับแล้วดีดกลับ แผน A Buy Stop เหนือจุดสูงสุดเอเชีย ไม่มีแผนขายเพราะ B เดิมอาจยังเปิด"
  }
 }
