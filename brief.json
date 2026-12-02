@@ -1,33 +1,32 @@
 {
  "v": 1,
- "date": "2026-12-02",
- "generated": "2026-12-03 00:08 +07",
- "rev": 2,
- "session": "LONDON_CLOSE",
- "session_note": "London/NY to 23:20: high 3,680.80, 3,645 at 23:20; ADP 76k miss; A filled, TP1+TP2 hit; old B 3,620 TP1+TP2 hit",
- "rev_note": "NEUTRAL after rejection at 3,679-3,680 resistance; A sell stop under Asia high 3,627.50; no buy: 3,684 stop 39 off",
- "price_ref": 3645.0,
+ "date": "2026-12-03",
+ "generated": "2026-12-03 06:50 +07",
+ "rev": 0,
+ "session": "NY_CLOSE",
+ "session_note": "NY: soft ADP 76k lifted gold to 3,680.80, close 3,659.70 (+1.50%); day 3,569.90-3,680.80. r2 sell stop 3,624 not filled",
+ "rev_note": "",
+ "price_ref": 3646.2,
  "bias": "NEUTRAL",
- "bias_note": "+1.1% on soft ADP but rejected at 3,680",
- "headline": "Gold hit 3,680.80 on soft ADP, back to 3,645; ISM svcs Thu 22:00, NFP Fri",
+ "bias_note": "Failed break of 3,587 low; yields 5.07%",
+ "headline": "Gold ~3,646 after +1.5% day on soft ADP; ISM services 22:00 BKK, NFP Fri",
  "summary": [
-  "Kitco day 3,569.90-3,680.80; 3,676.06 at 20:55 BKK, 3,674.10 at 21:05, bid 3,645.00 at 23:20 (+39.40, +1.09%)",
-  "ADP Nov 76k vs ~80k, Oct revised to 67k from 86k; yields and dollar eased briefly, 10y near 5.1%",
-  "High 3,680.80 sits on Kitco resistance 3,679; ~36 pullback since; next resistance 3,754, support 3,571",
-  "Old A buy stop 3,631 filled, TP1 3,652 and TP2 3,673 reached; old r0 B buy 3,620 hit TP1 3,638 and TP2 3,664",
-  "Fed Dec 9 hike 25bp ~89% (Reuters); ISM svcs Thu 22:00: orders off Thu 20:00 (rule 8); NFP Fri 20:30"
+  "Wed 3,569.90-3,680.80 (Kitco), close 3,659.70 (+54.10, +1.50%), top 20% of range; 3,646.20 at 06:37 BKK",
+  "ADP Nov 76k vs ~80k, Oct cut to 67k; Hormuz tanker mine strikes added haven demand; silver +3.2%",
+  "10y ~5.07%, 2y ~4.86%, DXY near 105; Fed Dec 9 hike 25bp ~91.5% (Kitco)",
+  "Res 3,656.04, 3,680.80, 3,700; sup 3,627.50, 3,600, 3,569.90; 20d MA ~3,777, 50d ~3,976 falling",
+  "ISM services Thu 22:00 BKK: pending orders off by 20:00 (rule 8); NFP Fri 20:30, FOMC Dec 10 02:00"
  ],
  "events": [
   "Thu 20:30 BKK  US jobless claims",
   "Thu 22:00 BKK  ISM services",
-  "Fri 20:30 BKK  US NFP (Nov)",
-  "Thu 12-10 02:00 BKK  FOMC"
+  "Fri 20:30 BKK  US NFP (Nov)"
  ],
  "levels": {
   "r": [
    3656.04,
    3680.8,
-   3754.0
+   3700.0
   ],
   "s": [
    3627.5,
@@ -43,8 +42,8 @@
    "entry": 3624.0,
    "sl": 3662.0,
    "tp1": 3604.0,
-   "tp2": 3591.0,
-   "note": "3.5 under Asia high 3,627.50, 21 off; SL 6 over 3,656.04, 38 = 1/3 of 111 range; TP 4 inside 3,600/3,587.20; RR 0.53/0.87"
+   "tp2": 3574.0,
+   "note": "3.5 under 3,627.50, 22 off; SL 38; RR 0.53/1.32"
   },
   {
    "id": "B",
@@ -54,38 +53,40 @@
    "sl": 0,
    "tp1": 0,
    "tp2": 0,
-   "note": "Buy stop over 3,680.80 = 3,684, 39 off (rule 4); buy limit ~3,633 would sit above A and both could open (11-26 rule)"
+   "note": "Buy stop over 3,680.80 = 3,684, 38 off (rule 4); no B"
   }
  ],
- "invalid": "Sell view void on 1h close above 3,662; above 3,680.80 opens 3,700-3,754",
- "risk_note": "TP1 RR 0.53 (<1.2): 3,600 support sits close; 1/3-range SL needs 38. No fill from today's plans open on paper (all TP2 hit). Cancel pending by Thu 20:00 BKK and close fills short of TP1 (rule 8, ISM svcs). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
- "lesson_applied": "Rules 1/4/5/6/8; 11-26 no opposite entries that can both open; 11-27 SL uses larger of prior and current range",
+ "invalid": "Sell view void on 1h close above 3,662; above 3,680.80 opens 3,700",
+ "risk_note": "TP1 RR 0.53 (<1.2): 3,600 sits close; TP2 RR 1.32. A repeats 12-02 r2 A 3,624: cancel the older order so it is not doubled. Cancel pending by Thu 20:00 BKK and close fills short of TP1 (rule 8, ISM svcs 22:00). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
+ "lesson_applied": "Rules 1/4/5/6/8; 12-02: buy stop over 3,680.80 skipped (38 off); SL 1/3 of 111 range",
  "review": {
-  "for_date": "2026-12-01",
+  "for_date": "2026-12-02",
   "result": "NOT_TRIGGERED",
-  "text": "Final r2: no entry. r0 A sell 3,604 filled, TP1 3,584 missed by 3.2, SL 3,640 hit; r0 B buy 3,652 and r1 A buy 3,659 filled, SLs hit after ISM/JOLTS; r1 B not filled. EA offline."
+  "text": "Final r2 sell stop 3,624 not filled (lows ~3,645 after 00:08, close 3,659.70). r0 A sell 3,584 filled, SL hit; r0 B buy 3,620 and r1 A buy 3,631 hit TP1+TP2. EA offline."
  },
  "sources": [
-  "Kitco spot 2026-12-02 11:07 and 11:20 ET",
-  "Kitco AM Report 2026-12-02 09:13 ET",
-  "Kitco ADP article 2026-12-02 08:21 ET",
-  "Reuters via rallies.ai 2026-12-02 10:35 GMT",
-  "GlobalEye24 2026-12-02 13:55 UTC",
-  "ad-hoc-news 2026-12-02"
+  "Kitco PM Report 2026-12-02 17:54 ET",
+  "Kitco spot 2026-12-02 18:37 ET",
+  "FXEmpire 2026-12-02 22:11 GMT",
+  "FXEmpire 2026-12-02 18:22 GMT",
+  "USAGOLD 2026-12-02",
+  "Mitrade 2026-12-02",
+  "ChainCatcher 2026-12-03",
+  "The Library (Reuters roundup) 2026-12-02"
  ],
  "th": {
-  "headline": "ทองขึ้นไป 3,680.80 หลัง ADP อ่อน ย่อกลับ 3,645 พฤหัส ISM ศุกร์ NFP",
-  "bias_note": "กลางๆ ขึ้นแรงแต่ติดต้าน 3,680",
+  "headline": "ทองราว 3,646 หลังบวก 1.5% จาก ADP อ่อน คืนนี้ ISM บริการ ศุกร์ NFP",
+  "bias_note": "กลางๆ หลุด 3,587 ไม่ไป บอนด์ 5.07%",
   "summary": [
-   "กรอบวัน 3,569.90-3,680.80 ล่าสุด 3,645.00 เวลา 23:20 น. +1.09%",
-   "ADP พ.ย. 76k ต่ำกว่าคาด 80k ต.ค. ปรับลงเป็น 67k ดอลลาร์ บอนด์ อ่อนชั่วคราว",
-   "สูงสุด 3,680.80 ตรงแนวต้าน 3,679 แล้วย่อราว 36 จุด ต้านถัดไป 3,754 รับ 3,571",
-   "แผน A เดิม Buy 3,631 เปิดแล้ว ถึง TP1 และ TP2 แผน B r0 Buy 3,620 ถึง TP1 และ TP2",
-   "Fed 9 ธ.ค. ขึ้น 25bp ราว 89% ISM บริการ พฤหัส 22:00 น. ยกเลิกออเดอร์ก่อน 20:00 น."
+   "พุธ กรอบ 3,569.90-3,680.80 ปิด 3,659.70 +1.50% ล่าสุด 3,646.20 เวลา 06:37 น.",
+   "ADP พ.ย. 76k ต่ำกว่าคาด 80k ต.ค. ปรับลงเป็น 67k ข่าวเรือโดนทุ่นระเบิด ฮอร์มุซ หนุนทอง",
+   "บอนด์ 10 ปี ราว 5.07% ดอลลาร์ใกล้ 105 Fed 9 ธ.ค. ขึ้นดอกเบี้ย 25bp ราว 91.5%",
+   "ต้าน 3,656.04 3,680.80 3,700 รับ 3,627.50 3,600 3,569.90",
+   "ISM บริการ พฤหัส 22:00 น. ยกเลิกออเดอร์ก่อน 20:00 น. NFP ศุกร์ 20:30 น."
   ],
   "invalid": "ปิด 1 ชม. เหนือ 3,662 แผนขายใช้ไม่ได้ ผ่าน 3,680.80 ไปทาง 3,700",
-  "review_text": "แผนสุดท้าย r2 ไม่มีจุดเข้า r0 Sell 3,604 เปิดแล้ว ขาด TP1 3.2 โดน SL r0 Buy 3,652 และ r1 Buy 3,659 เปิดแล้วโดน SL หลังข่าว ISM EA ออฟไลน์",
-  "session_note": "ลอนดอน นิวยอร์ก ขึ้นไป 3,680.80 หลัง ADP อ่อน ย่อกลับ 3,645 แผน A เดิมถึง TP2 แผน B r0 ถึง TP2",
-  "rev_note": "มุมมองกลางๆ ติดต้าน 3,680 แผน A Sell Stop ใต้สูงสุดเอเชีย 3,627.50 ไม่มีแผนซื้อเพราะห่างเกินกฎ"
+  "review_text": "แผน r2 Sell Stop 3,624 ไม่ถูกเปิด ต่ำสุดหลัง 00:08 ราว 3,645 ปิด 3,659.70 r0 Sell 3,584 โดน SL r0 Buy 3,620 และ r1 Buy 3,631 ถึง TP1 TP2 EA ออฟไลน์",
+  "session_note": "นิวยอร์ก ADP อ่อน ทองขึ้นไป 3,680.80 ปิด 3,659.70 +1.50% แผน Sell Stop 3,624 ล่าสุดไม่ถูกเปิด",
+  "rev_note": ""
  }
 }
