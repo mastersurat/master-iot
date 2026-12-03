@@ -1,94 +1,92 @@
 {
  "v": 1,
  "date": "2026-12-03",
- "generated": "2026-12-03 16:40 +07",
- "rev": 1,
- "session": "ASIA_CLOSE",
- "session_note": "Asia ~3,644-3,664 (Reuters 3,651.91 13:15 BKK); A sell stop 3,624 not triggered, no B; ISM services 22:00 BKK",
- "rev_note": "No entries: rule 8 cancels at 20:00 for ISM; 19-pt Asia range vs 37 min SL (rule 6) gives TP1 RR < 0.35 both ways",
- "price_ref": 3651.91,
- "bias": "NEUTRAL",
- "bias_note": "Inside day 3,644-3,664 under 3,680.80; ISM next",
- "headline": "Gold flat ~3,652 in tight Asia range; no entries before ISM services 22:00 BKK",
+ "generated": "2026-12-04 00:20 +07",
+ "rev": 2,
+ "session": "LONDON_CLOSE",
+ "session_note": "London ripped 3,652->3,766 (+2.9%); ISM 55.8 beat, claims 181k; old A sell stop 3,624 not hit (low 3,637.40); r1 had no A/B",
+ "rev_note": "No entries: day +2.9% and post-ISM (rules 3/7) need 1h high/low within 10 of ref; buy stop TP1 RR 0.17, sell stop 22 off",
+ "price_ref": 3766.2,
+ "bias": "BULLISH",
+ "bias_note": "+2.9% day, holding 3,750-3,766 highs; no chase into NFP",
+ "headline": "Gold +2.9% to ~3,766 two-week high despite ISM/claims beats; no entries into Fri NFP",
  "summary": [
-  "Asia Thu ~3,644.35-3,663.48 (Mitrade, Reuters 04:21 GMT); 3,651.91 at 13:15 BKK (Reuters), Wed close 3,659.70",
-  "r0 A sell stop 3,624 not triggered (low ~3,644); still pending if placed: cancel by 20:00 BKK (rule 8), also 12-02 r2 copy",
-  "DXY high 105.09, 10y near 5%, Fed Dec 9 hike 25bp ~91-92.5% (CME); NFP Fri consensus ~90k vs 165k Oct",
-  "Res 3,663.48, 3,680.80 (Wed high), 3,700; sup 3,644.35, 3,627.50, 3,600",
-  "No entry: window to 20:00 is 3h; rule 6 SL >= 37 vs 19-pt range -> TP1 RR 0.2-0.3; post-ISM setups next update ~00:00"
+  "London/NY Thu: 3,652 -> 3,737.97 06:00 ET, 3,753.76 12:24 GMT, 3,764.79 after ISM 10:00 ET, 3,766.20 ~11:00 ET",
+  "Day low 3,637.40 (Kitco); +2.9% vs 3,659.70 close; ISM services 55.8 vs 54.5, claims 181k vs 192k shrugged off",
+  "Drivers: soft ADP, crypto selloff into bullion, DXY off 105.10 21-month high; Dec 9 hike still fully priced",
+  "Old sell stops 3,624 (12-03 r0, 12-02 r2) not hit, now ~140 below: cancel by hand if still pending",
+  "No entry: rules 3/7 after +2.9% and ISM; buy stop 3,770 TP1 3,781 vs SL 3,706 RR 0.17; next plan 06:41"
  ],
  "events": [
-  "Thu 20:30 BKK  US jobless claims",
-  "Thu 22:00 BKK  ISM services",
-  "Fri 20:30 BKK  US NFP (Nov)",
+  "Fri 20:30 BKK  US NFP (Nov), consensus ~90k",
   "Thu Dec 10 02:00 BKK  FOMC decision"
  ],
  "levels": {
   "r": [
-   3663.48,
-   3680.8,
-   3700.0
+   3785.0,
+   3860.0,
+   3873.68
   ],
   "s": [
-   3644.35,
-   3627.5,
-   3600.0
+   3748.2,
+   3710.78,
+   3680.8
   ]
  },
  "plans": [
   {
    "id": "A",
-   "side": "SELL",
-   "type": "NONE",
-   "entry": 0,
-   "sl": 0,
-   "tp1": 0,
-   "tp2": 0,
-   "note": "Sell stop 3,641 under Asia low: SL 3,685 (44), TP1 3,631 before 3,627.50 = RR 0.23; no A"
-  },
-  {
-   "id": "B",
    "side": "BUY",
    "type": "NONE",
    "entry": 0,
    "sl": 0,
    "tp1": 0,
    "tp2": 0,
-   "note": "Buy stop 3,667 over Asia high: SL 3,622 (45), TP1 3,675 before 3,679.59 = RR 0.18; no B"
+   "note": "Buy stop 3,770 over 3,766.20: rule 3 bars with-trend stops after +2.9%; SL 3,706 (64), TP1 3,781 before 3,785 = RR 0.17"
+  },
+  {
+   "id": "B",
+   "side": "SELL",
+   "type": "NONE",
+   "entry": 0,
+   "sl": 0,
+   "tp1": 0,
+   "tp2": 0,
+   "note": "Sell stop 3,744 under 3,748.20 is 22 off ref, no 1h low (rule 7 max 10); SL 3,787, TP1 3,715 RR 0.67; no B"
   }
  ],
- "invalid": "Neutral void on 1h close above 3,680.80 (opens 3,700) or below 3,627.50 (opens 3,600)",
- "risk_note": "No new entry this update. Old sell stops 3,624 (12-03 r0, 12-02 r2) may still be pending: cancel by 20:00 BKK (rule 8, ISM 22:00). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
- "lesson_applied": "Rules 1/4/5/6/8; 11-16 skip if TP1 RR < 0.5; rule 8 posts post-ISM entries in the next revision",
+ "invalid": "Bullish void on 1h close below 3,710.78 (100 SMA 4h), opens 3,680.80; above 3,785 opens 3,860",
+ "risk_note": "No new entry. Old sell stops 3,624 (12-03 r0, 12-02 r2) still pending if placed: cancel by hand. All orders off by Fri 18:30 BKK (NFP 20:30, rule 8). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
+ "lesson_applied": "Rules 3/7 (+2.9% day, post-ISM: entries max 10 from ref off a 1h extreme), 5/6 (TP before 3,785, SL >= 43), 8 (NFP)",
  "review": {
   "for_date": "2026-12-02",
   "result": "NOT_TRIGGERED",
   "text": "Final r2 sell stop 3,624 not filled (lows ~3,645 after 00:08, close 3,659.70). r0 A sell 3,584 filled, SL hit; r0 B buy 3,620 and r1 A buy 3,631 hit TP1+TP2. EA offline."
  },
  "sources": [
-  "Reuters via Asharq Al-Awsat 2026-12-03 06:15 GMT",
-  "Reuters via Business Recorder 2026-12-03 00:39 GMT",
-  "Startup Fortune 2026-12-03 04:21 GMT",
+  "Kitco 2026-12-03 10:00 ET (ISM 55.8, 3,764.79)",
+  "Kitco 2026-12-03 08:45 ET (claims 181k, 3,757.70)",
+  "Reuters via Kitco 2026-12-03 12:24 GMT",
+  "Kitco spot page 2026-12-03 06:43 ET",
+  "The Library 2026-12-03 11:15 ET (Kitco 3,766.20)",
+  "Misryoum 2026-12-03 06:00 ET",
+  "TMGM/FXStreet 2026-12-03",
   "Mitrade 2026-12-03",
-  "Tickeron 2026-12-03",
-  "Upstox live blog 2026-12-03",
-  "Trading Economics 2026-12-03",
-  "Tradingpedia 2026-12-03 07:51 GMT",
-  "TradingNews 2026-12-02"
+  "Investing.com 2026-12-03"
  ],
  "th": {
-  "headline": "ทองนิ่งราว 3,652 กรอบเอเชียแคบ ไม่ตั้งออเดอร์ก่อน ISM บริการ 22:00 น.",
-  "bias_note": "กลางๆ กรอบแคบ 3,644-3,664 รอ ISM",
+  "headline": "ทองพุ่ง 2.9% ไปราว 3,766 สูงสุด 2 สัปดาห์ ไม่ตั้งไม้ก่อน NFP ศุกร์",
+  "bias_note": "ขาขึ้น แต่ไม่ไล่ซื้อก่อน NFP",
   "summary": [
-   "เอเชียพฤหัส ราว 3,644.35-3,663.48 ล่าสุด 3,651.91 เวลา 13:15 น. ปิดพุธ 3,659.70",
-   "r0 Sell Stop 3,624 ไม่ถูกเปิด ถ้ายังตั้งอยู่ ยกเลิกก่อน 20:00 น. รวมไม้ซ้ำจาก r2 เมื่อวาน",
-   "ดอลลาร์สูงสุด 105.09 บอนด์ 10 ปี ใกล้ 5% Fed 9 ธ.ค. ขึ้น 25bp ราว 91-92.5%",
-   "ต้าน 3,663.48 3,680.80 3,700 รับ 3,644.35 3,627.50 3,600",
-   "ไม่ตั้งไม้ เหลือเวลาถึง 20:00 น. แค่ 3 ชม. SL ขั้นต่ำ 37 แต่กรอบแค่ 19 RR ต่ำเกิน"
+   "ลอนดอน-นิวยอร์ก พฤหัส 3,652 ขึ้นไป 3,753.76 แล้ว 3,764.79 หลัง ISM ล่าสุด 3,766.20",
+   "ต่ำสุดวัน 3,637.40 บวก 2.9% ISM บริการ 55.8 ดีกว่าคาด Claims 181k แต่ทองไม่ลง",
+   "แรงหนุน ADP อ่อน เงินไหลออกจากคริปโต ดอลลาร์ถอยจาก 105.10 Fed 9 ธ.ค. ยังขึ้นแน่",
+   "Sell Stop 3,624 เดิม ไม่ถูกเปิด ห่างราว 140 ถ้ายังตั้งอยู่ ยกเลิกเองในแอป",
+   "ไม่ตั้งไม้ หลังบวก 2.9% และ ISM กฎ 3 และ 7 RR ไม่ถึง แผนใหม่ 06:41 น."
   ],
-  "invalid": "ปิด 1 ชม. เหนือ 3,680.80 ไปทาง 3,700 หลุด 3,627.50 ไปทาง 3,600",
+  "invalid": "ปิด 1 ชม. ใต้ 3,710.78 ขาขึ้นใช้ไม่ได้ ไปทาง 3,680.80",
   "review_text": "แผน r2 Sell Stop 3,624 ไม่ถูกเปิด ต่ำสุดหลัง 00:08 ราว 3,645 ปิด 3,659.70 r0 Sell 3,584 โดน SL r0 Buy 3,620 และ r1 Buy 3,631 ถึง TP1 TP2 EA ออฟไลน์",
-  "session_note": "เอเชียแกว่งแคบ 3,644-3,664 ล่าสุด 3,651.91 แผน A Sell Stop 3,624 ไม่ถูกเปิด B ไม่มี",
-  "rev_note": "รอบนี้ไม่ตั้งไม้ ต้องยกเลิกก่อน 20:00 น. เพราะ ISM และ RR ต่ำกว่า 0.5 แผนหลังข่าวมารอบเที่ยงคืน"
+  "session_note": "ลอนดอน ทองพุ่ง 3,652 ไป 3,766 บวก 2.9% ISM ดีแต่ทองไม่ลง r1 ไม่มีแผน A B Sell Stop 3,624 เดิมไม่ถูกเปิด",
+  "rev_note": "รอบนี้ไม่ตั้งไม้ หลังวันบวกเกิน 2.5% และหลัง ISM ต้องเข้าใกล้ราคา 10 จุด Buy Stop ได้ RR แค่ 0.17"
  }
 }
