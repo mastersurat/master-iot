@@ -1,0 +1,94 @@
+{
+ "v": 1,
+ "date": "2026-12-04",
+ "generated": "2026-12-04 06:46 +07",
+ "rev": 0,
+ "session": "NY_CLOSE",
+ "session_note": "NY: faded from 3,778.30 high to close ~3,732.70 (+2.0%); day 3,637.40-3,778.30 on ADP/crypto flows. r2 had no entries",
+ "rev_note": "",
+ "price_ref": 3725.9,
+ "bias": "NEUTRAL",
+ "bias_note": "+2% day faded 48 from top; NFP 20:30 BKK",
+ "headline": "Gold ~3,726 after +2% day faded from 3,778.30; no entries before NFP 20:30 BKK",
+ "summary": [
+  "Thu 3,637.40-3,778.30 (Kitco), close ~3,732.70 (+73.0, +2.0%); 3,725.90 at 06:37 BKK",
+  "Drivers: soft ADP, crypto selloff (Bitcoin 2-yr low), lower oil; silver +4.1% 46.34; Feb fut settled 3,770.90",
+  "Faded 48 from top: 3,743 at 23:46 BKK, 3,756 at 01:57, 3,729.60 at 04:45; daily RSI ~45.6, 100d SMA ~4,140",
+  "10y ~5.07%; CME Dec 9 hike 25bp ~91%, 50bp ~9%; Williams hawkish; NFP cons 90k (Oct 165k), jobless 4.1%",
+  "No entry: SL >= 47 (1/3 of 141 range) vs levels 17-26 away gives TP1 RR < 0.5; all orders off 18:30 BKK"
+ ],
+ "events": [
+  "Fri 20:30 BKK  US NFP Nov, cons 90k",
+  "Fri 22:00 BKK  UMich sentiment",
+  "Thu 02:00 BKK  FOMC Dec 10 decision"
+ ],
+ "levels": {
+  "r": [
+   3743.04,
+   3756.0,
+   3778.3
+  ],
+  "s": [
+   3700.0,
+   3680.8,
+   3637.4
+  ]
+ },
+ "plans": [
+  {
+   "id": "A",
+   "side": "BUY",
+   "type": "NONE",
+   "entry": 0,
+   "sl": 0,
+   "tp1": 0,
+   "tp2": 0,
+   "note": "Buy stop 3,747: SL 3,695 (52), TP1 3,762 RR 0.29; no A"
+  },
+  {
+   "id": "B",
+   "side": "SELL",
+   "type": "NONE",
+   "entry": 0,
+   "sl": 0,
+   "tp1": 0,
+   "tp2": 0,
+   "note": "Sell stop under 3,700 is 30 off (rule 4 max 25); no B"
+  }
+ ],
+ "invalid": "Neutral void on 1h close above 3,756 (opens 3,778) or below 3,700 (opens 3,680.80)",
+ "risk_note": "No new entry before NFP 20:30 BKK; any order off by 18:30 (rule 8). Old sell stops 3,624 (12-02 r2, 12-03 r0) ~100 below: cancel by hand. EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
+ "lesson_applied": "Rules 4/5/6/8 + 12-03 next-level TP1 test: best TP1 RR 0.29 < 0.5, so no entry pre-NFP",
+ "review": {
+  "for_date": "2026-12-03",
+  "result": "NOT_TRIGGERED",
+  "text": "Final r2 had no entries; its skipped sell stop 3,744 would be open ~+18. r0 sell stop 3,624 missed by 13.4 (low 3,637.40). r1 none; skipped buy stop 3,667 ran to 3,778.30. EA offline."
+ },
+ "sources": [
+  "Kitco spot 2026-12-03 18:37 ET",
+  "Reuters via Rallies 2026-12-03 13:57 ET",
+  "Reuters via Korea Times 2026-12-03 11:46 ET",
+  "TMGM/FXStreet 2026-12-03 23:20 GMT",
+  "FXDailyReport 2026-12-03",
+  "RoboForex 2026-12-03",
+  "Finimize 2026-12-03",
+  "Trading Economics 2026-12-03",
+  "Thrive Markets week ahead 2026-11-30",
+  "TD Economics calendar 2026-11-27"
+ ],
+ "th": {
+  "headline": "ทองราว 3,726 บวก 2% แล้วย่อจาก 3,778 ไม่ตั้งออเดอร์ก่อน NFP 20:30 น.",
+  "bias_note": "กลางๆ บวก 2% แต่ย่อจากยอด 48 รอ NFP",
+  "summary": [
+   "พฤหัส กรอบ 3,637.40-3,778.30 ปิดราว 3,732.70 +2.0% ล่าสุด 3,725.90 เวลา 06:37 น.",
+   "แรงหนุน ADP อ่อน คริปโตเทขาย Bitcoin ต่ำสุดรอบ 2 ปี น้ำมันลง เงินบวก 4.1%",
+   "ย่อจากยอด 3,743 เวลา 23:46 น. 3,756 เวลา 01:57 น. 3,729.60 เวลา 04:45 น. RSI รายวัน 45.6",
+   "บอนด์ 10 ปี ราว 5.07% Fed 9 ธ.ค. ขึ้น 25bp ราว 91% NFP คาด 90k ต.ค. 165k",
+   "ไม่ตั้งออเดอร์ SL ต้องอย่างน้อย 47 แต่แนวใกล้ 17-26 RR ไม่ถึง 0.5 ปิดออเดอร์ 18:30 น."
+  ],
+  "invalid": "ปิด 1 ชม. เหนือ 3,756 ไปทาง 3,778 หลุด 3,700 ไปทาง 3,680.80",
+  "review_text": "r2 ไม่มีแผนเข้า Sell Stop 3,744 ที่ข้ามไปจะบวกราว 18 r0 Sell Stop 3,624 ขาด 13.4 ต่ำสุด 3,637.40 r1 ไม่มีแผน Buy Stop 3,667 ที่ข้ามไปวิ่งถึง 3,778.30 EA ออฟไลน์",
+  "session_note": "นิวยอร์ก ทองขึ้นถึง 3,778.30 แล้วย่อ ปิดราว 3,732.70 +2.0% แผน r2 ไม่มีออเดอร์",
+  "rev_note": ""
+ }
+}
