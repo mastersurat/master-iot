@@ -1,0 +1,94 @@
+{
+ "v": 1,
+ "date": "2026-12-03",
+ "generated": "2026-12-03 16:40 +07",
+ "rev": 1,
+ "session": "ASIA_CLOSE",
+ "session_note": "Asia ~3,644-3,664 (Reuters 3,651.91 13:15 BKK); A sell stop 3,624 not triggered, no B; ISM services 22:00 BKK",
+ "rev_note": "No entries: rule 8 cancels at 20:00 for ISM; 19-pt Asia range vs 37 min SL (rule 6) gives TP1 RR < 0.35 both ways",
+ "price_ref": 3651.91,
+ "bias": "NEUTRAL",
+ "bias_note": "Inside day 3,644-3,664 under 3,680.80; ISM next",
+ "headline": "Gold flat ~3,652 in tight Asia range; no entries before ISM services 22:00 BKK",
+ "summary": [
+  "Asia Thu ~3,644.35-3,663.48 (Mitrade, Reuters 04:21 GMT); 3,651.91 at 13:15 BKK (Reuters), Wed close 3,659.70",
+  "r0 A sell stop 3,624 not triggered (low ~3,644); still pending if placed: cancel by 20:00 BKK (rule 8), also 12-02 r2 copy",
+  "DXY high 105.09, 10y near 5%, Fed Dec 9 hike 25bp ~91-92.5% (CME); NFP Fri consensus ~90k vs 165k Oct",
+  "Res 3,663.48, 3,680.80 (Wed high), 3,700; sup 3,644.35, 3,627.50, 3,600",
+  "No entry: window to 20:00 is 3h; rule 6 SL >= 37 vs 19-pt range -> TP1 RR 0.2-0.3; post-ISM setups next update ~00:00"
+ ],
+ "events": [
+  "Thu 20:30 BKK  US jobless claims",
+  "Thu 22:00 BKK  ISM services",
+  "Fri 20:30 BKK  US NFP (Nov)",
+  "Thu Dec 10 02:00 BKK  FOMC decision"
+ ],
+ "levels": {
+  "r": [
+   3663.48,
+   3680.8,
+   3700.0
+  ],
+  "s": [
+   3644.35,
+   3627.5,
+   3600.0
+  ]
+ },
+ "plans": [
+  {
+   "id": "A",
+   "side": "SELL",
+   "type": "NONE",
+   "entry": 0,
+   "sl": 0,
+   "tp1": 0,
+   "tp2": 0,
+   "note": "Sell stop 3,641 under Asia low: SL 3,685 (44), TP1 3,631 before 3,627.50 = RR 0.23; no A"
+  },
+  {
+   "id": "B",
+   "side": "BUY",
+   "type": "NONE",
+   "entry": 0,
+   "sl": 0,
+   "tp1": 0,
+   "tp2": 0,
+   "note": "Buy stop 3,667 over Asia high: SL 3,622 (45), TP1 3,675 before 3,679.59 = RR 0.18; no B"
+  }
+ ],
+ "invalid": "Neutral void on 1h close above 3,680.80 (opens 3,700) or below 3,627.50 (opens 3,600)",
+ "risk_note": "No new entry this update. Old sell stops 3,624 (12-03 r0, 12-02 r2) may still be pending: cancel by 20:00 BKK (rule 8, ISM 22:00). EA feed stale since 11-27. Scenario analysis from public sources. Not financial advice.",
+ "lesson_applied": "Rules 1/4/5/6/8; 11-16 skip if TP1 RR < 0.5; rule 8 posts post-ISM entries in the next revision",
+ "review": {
+  "for_date": "2026-12-02",
+  "result": "NOT_TRIGGERED",
+  "text": "Final r2 sell stop 3,624 not filled (lows ~3,645 after 00:08, close 3,659.70). r0 A sell 3,584 filled, SL hit; r0 B buy 3,620 and r1 A buy 3,631 hit TP1+TP2. EA offline."
+ },
+ "sources": [
+  "Reuters via Asharq Al-Awsat 2026-12-03 06:15 GMT",
+  "Reuters via Business Recorder 2026-12-03 00:39 GMT",
+  "Startup Fortune 2026-12-03 04:21 GMT",
+  "Mitrade 2026-12-03",
+  "Tickeron 2026-12-03",
+  "Upstox live blog 2026-12-03",
+  "Trading Economics 2026-12-03",
+  "Tradingpedia 2026-12-03 07:51 GMT",
+  "TradingNews 2026-12-02"
+ ],
+ "th": {
+  "headline": "ทองนิ่งราว 3,652 กรอบเอเชียแคบ ไม่ตั้งออเดอร์ก่อน ISM บริการ 22:00 น.",
+  "bias_note": "กลางๆ กรอบแคบ 3,644-3,664 รอ ISM",
+  "summary": [
+   "เอเชียพฤหัส ราว 3,644.35-3,663.48 ล่าสุด 3,651.91 เวลา 13:15 น. ปิดพุธ 3,659.70",
+   "r0 Sell Stop 3,624 ไม่ถูกเปิด ถ้ายังตั้งอยู่ ยกเลิกก่อน 20:00 น. รวมไม้ซ้ำจาก r2 เมื่อวาน",
+   "ดอลลาร์สูงสุด 105.09 บอนด์ 10 ปี ใกล้ 5% Fed 9 ธ.ค. ขึ้น 25bp ราว 91-92.5%",
+   "ต้าน 3,663.48 3,680.80 3,700 รับ 3,644.35 3,627.50 3,600",
+   "ไม่ตั้งไม้ เหลือเวลาถึง 20:00 น. แค่ 3 ชม. SL ขั้นต่ำ 37 แต่กรอบแค่ 19 RR ต่ำเกิน"
+  ],
+  "invalid": "ปิด 1 ชม. เหนือ 3,680.80 ไปทาง 3,700 หลุด 3,627.50 ไปทาง 3,600",
+  "review_text": "แผน r2 Sell Stop 3,624 ไม่ถูกเปิด ต่ำสุดหลัง 00:08 ราว 3,645 ปิด 3,659.70 r0 Sell 3,584 โดน SL r0 Buy 3,620 และ r1 Buy 3,631 ถึง TP1 TP2 EA ออฟไลน์",
+  "session_note": "เอเชียแกว่งแคบ 3,644-3,664 ล่าสุด 3,651.91 แผน A Sell Stop 3,624 ไม่ถูกเปิด B ไม่มี",
+  "rev_note": "รอบนี้ไม่ตั้งไม้ ต้องยกเลิกก่อน 20:00 น. เพราะ ISM และ RR ต่ำกว่า 0.5 แผนหลังข่าวมารอบเที่ยงคืน"
+ }
+}
